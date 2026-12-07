@@ -1,0 +1,7 @@
+name = "otimizador-pareceres"
+compatibility_date = "2026-12-07"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "otimizador-pareceres"
+database_id = "SUBSTITUIR_PELO_ID_CRIADO"

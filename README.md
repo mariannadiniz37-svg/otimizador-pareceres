@@ -1,2 +1,3 @@
-# otimizador-pareceres
-Sistema inteligente para geração de pareceres.
+# Otimizador de Pareceres
+
+Implementação da estrutura completa em andamento.
